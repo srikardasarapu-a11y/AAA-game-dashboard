@@ -46,26 +46,39 @@ function GameCard({ game, onSelect, onAddToWatchlist, watchlist }) {
       className="parallax-card glass-card rounded-2xl overflow-hidden cursor-pointer group flex flex-col h-[380px] select-none border border-slate-800 transition-all duration-300 relative"
     >
       {/* Cover Gradient/Theme Header */}
-      <div className={`h-40 bg-gradient-to-br ${game.coverColor} relative p-4 flex flex-col justify-between shrink-0`}>
+      <div className="h-40 relative p-4 flex flex-col justify-between shrink-0 overflow-hidden">
+        {/* Background Image or Gradient fallback */}
+        {game.coverImage ? (
+          <img 
+            src={game.coverImage} 
+            alt={game.name}
+            className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+          />
+        ) : (
+          <div className={`absolute inset-0 bg-gradient-to-br ${game.coverColor}`} />
+        )}
+        
         {/* Subtle grid pattern inside background */}
-        <div className="absolute inset-0 bg-grid-cyber opacity-30 mix-blend-overlay" />
+        <div className="absolute inset-0 bg-grid-cyber opacity-30 mix-blend-overlay z-10" />
+        {/* Dark overlay for text readability */}
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/40 to-transparent z-10" />
         
         {/* Status badges */}
-        <div className="flex justify-between items-start z-10 w-full">
+        <div className="flex justify-between items-start z-20 w-full">
           <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border uppercase tracking-wider ${
             game.status === 'Confirmed' 
-              ? 'bg-green-950/60 text-green-400 border-green-800/40' 
-              : 'bg-amber-950/60 text-amber-400 border-amber-800/40 animate-pulse'
+              ? 'bg-green-950/80 text-green-400 border-green-800/40' 
+              : 'bg-amber-950/80 text-amber-400 border-amber-800/40 animate-pulse'
           }`}>
             {game.status}
           </span>
-          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-black/60 text-slate-300 border border-slate-800 uppercase tracking-wider">
+          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-black/80 text-slate-300 border border-slate-800 uppercase tracking-wider">
             {game.engine}
           </span>
         </div>
 
         {/* Quick action floating buttons (appear on hover) */}
-        <div className="absolute inset-0 bg-slate-950/80 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3 z-20">
+        <div className="absolute inset-0 bg-slate-950/85 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3 z-30">
           <button
             onClick={(e) => {
               e.stopPropagation();
@@ -103,7 +116,7 @@ function GameCard({ game, onSelect, onAddToWatchlist, watchlist }) {
         </div>
 
         {/* Title overlay */}
-        <div className="z-10 mt-auto">
+        <div className="z-20 mt-auto">
           <h4 className="text-white text-lg font-black tracking-tight leading-tight group-hover:text-cyan-300 transition-colors drop-shadow-md">
             {game.name}
           </h4>

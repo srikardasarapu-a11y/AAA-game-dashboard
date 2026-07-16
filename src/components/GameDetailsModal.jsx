@@ -20,15 +20,26 @@ export default function GameDetailsModal({ game, onClose }) {
           <X className="w-5 h-5" />
         </button>
 
-        {/* Banner Cover with Gradients */}
-        <div className={`h-56 bg-gradient-to-br ${game.coverColor} relative p-6 md:p-8 flex flex-col justify-end shrink-0`}>
-          <div className="absolute inset-0 bg-grid-cyber opacity-20 mix-blend-overlay" />
-          {/* Black fade overlay on banner */}
-          <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
+        {/* Banner Cover with Gradients / Images */}
+        <div className="h-56 relative p-6 md:p-8 flex flex-col justify-end shrink-0 overflow-hidden">
+          {/* Background Image or Gradient fallback */}
+          {game.coverImage ? (
+            <img 
+              src={game.coverImage} 
+              alt={game.name}
+              className="absolute inset-0 w-full h-full object-cover"
+            />
+          ) : (
+            <div className={`absolute inset-0 bg-gradient-to-br ${game.coverColor}`} />
+          )}
           
-          <div className="z-10 relative">
+          <div className="absolute inset-0 bg-grid-cyber opacity-20 mix-blend-overlay z-10" />
+          {/* Black fade overlay on banner */}
+          <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent z-10" />
+          
+          <div className="z-20 relative">
             <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-purple-600/90 text-white uppercase tracking-wider mb-2 inline-block">
-              {game.status} Released Status
+              {game.status} Release Status
             </span>
             <h2 className="text-2xl md:text-4xl font-black text-white tracking-tight drop-shadow-lg leading-tight">
               {game.name}

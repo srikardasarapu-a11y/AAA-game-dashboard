@@ -16,6 +16,7 @@ export const MOCK_GAMES = [
     budget: 1500, // Estimated production + marketing budget
     hypeScore: 100, // Community interest index
     coverColor: "from-fuchsia-600 via-rose-500 to-amber-500",
+    coverImage: "/gta6-cover.png",
     tagline: "Return to Vice City in Rockstar's most ambitious open-world game ever.",
     trailers: [
       { title: "Official Trailer 1", duration: "1:30", url: "https://www.youtube.com/watch?v=QdBZY2fkU-0" },
@@ -45,6 +46,7 @@ export const MOCK_GAMES = [
     budget: 180,
     hypeScore: 94,
     coverColor: "from-amber-600 via-yellow-700 to-sky-950",
+    coverImage: "/wilds-cover.png",
     tagline: "Embark on a hunt through living, changing ecosystems with dynamic weather.",
     trailers: [
       { title: "Release Date Announcement Trailer", duration: "2:15", url: "https://www.youtube.com/watch?v=l_aCo4k90yU" },
@@ -73,6 +75,7 @@ export const MOCK_GAMES = [
     budget: 220,
     hypeScore: 92,
     coverColor: "from-stone-900 via-teal-950 to-emerald-950",
+    coverImage: "/yotei-cover.png",
     tagline: "Follow Atsu in 1603 Japan as she carves a path of vengeance around Mount Yotei.",
     trailers: [
       { title: "State of Play Announcement Trailer", duration: "2:46", url: "https://www.youtube.com/watch?v=7u7aVz28258" }
@@ -100,6 +103,7 @@ export const MOCK_GAMES = [
     budget: 160,
     hypeScore: 88,
     coverColor: "from-red-800 via-stone-900 to-black",
+    coverImage: "/doom-cover.png",
     tagline: "The prequel origin story of the Doom Slayer's rage, featuring a shield chainsaw.",
     trailers: [
       { title: "Official Reveal Trailer", duration: "2:04", url: "https://www.youtube.com/watch?v=4GdP22NkhkU" }
@@ -127,6 +131,7 @@ export const MOCK_GAMES = [
     budget: 300,
     hypeScore: 89,
     coverColor: "from-yellow-600 via-orange-850 to-red-950",
+    coverImage: "/wolverine-cover.png",
     tagline: "An emotional, blood-soaked action journey centering on Logan's raw claws.",
     trailers: [
       { title: "Teaser Trailer", duration: "0:53", url: "https://www.youtube.com/watch?v=o3z_rEEl3Ew" }
@@ -154,6 +159,7 @@ export const MOCK_GAMES = [
     budget: 250,
     hypeScore: 82,
     coverColor: "from-emerald-700 via-teal-900 to-zinc-950",
+    coverImage: "/fable-cover.png",
     tagline: "What does it mean to be a Hero? Discover Albion through Playground's gorgeous lens.",
     trailers: [
       { title: "Official Trailer 2024", duration: "2:41", url: "https://www.youtube.com/watch?v=zJgC93t8N44" }
@@ -181,6 +187,7 @@ export const MOCK_GAMES = [
     budget: 230,
     hypeScore: 87,
     coverColor: "from-neutral-900 via-slate-800 to-amber-900",
+    coverImage: "/death-stranding-2-cover.png",
     tagline: "Should we have connected? Journey beyond the UCA with Sam Bridges to save humanity once more.",
     trailers: [
       { title: "Official State of Play Trailer", duration: "9:40", url: "https://www.youtube.com/watch?v=F0fSzw4fQW8" }
@@ -208,6 +215,7 @@ export const MOCK_GAMES = [
     budget: 350,
     hypeScore: 90,
     coverColor: "from-cyan-900 via-slate-900 to-black",
+    coverImage: "/elder-scrolls-6-cover.png",
     tagline: "The next chapter in the legendary open-world fantasy role-playing franchise.",
     trailers: [
       { title: "Official Teaser Trailer", duration: "0:36", url: "https://www.youtube.com/watch?v=OkFdqqyI8y4" }
@@ -235,6 +243,7 @@ export const MOCK_GAMES = [
     budget: 180,
     hypeScore: 81,
     coverColor: "from-teal-850 via-cyan-900 to-indigo-950",
+    coverImage: "/judas-cover.png",
     tagline: "From the creator of BioShock, Ken Levine presents a narrative FPS set in a disintegrating starship.",
     trailers: [
       { title: "Story Trailer 2024", duration: "1:56", url: "https://www.youtube.com/watch?v=3W3zN4s9dGo" }
@@ -262,6 +271,7 @@ export const MOCK_GAMES = [
     budget: 400,
     hypeScore: 99,
     coverColor: "from-orange-600 via-stone-800 to-neutral-950",
+    coverImage: "/half-life-3-cover.png",
     tagline: "The mythical climax of Gordon Freeman's fight against the Combine.",
     trailers: [],
     sentiment: {
@@ -287,6 +297,7 @@ export const MOCK_GAMES = [
     budget: 100,
     hypeScore: 88,
     coverColor: "from-indigo-850 via-purple-900 to-rose-950",
+    coverImage: "/metroid-prime-4-cover.png",
     tagline: "Samus Aran returns to track the Space Pirates in this high-fidelity first-person adventure.",
     trailers: [
       { title: "First Gameplay Trailer", duration: "2:04", url: "https://www.youtube.com/watch?v=q6d_g3Q1oF8" }
@@ -313,6 +324,7 @@ export const MOCK_GAMES = [
     budget: 150,
     hypeScore: 68,
     coverColor: "from-blue-900 via-indigo-950 to-slate-950",
+    coverImage: "/pragmata-cover.png",
     tagline: "Explore a near-future dystopian moon world in this enigmatic sci-fi action adventure.",
     trailers: [
       { title: "Teaser Update Trailer", duration: "1:44", url: "https://www.youtube.com/watch?v=R329Nia6bE4" }
